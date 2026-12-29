@@ -1,0 +1,6 @@
+{
+  "name": "GramPath",
+  "description": "An offline-first, low-bandwidth learning platform built for rural students with bilingual lessons, interactive practice, audio read-aloud, and downloadable study packs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
